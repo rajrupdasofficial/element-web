@@ -68,7 +68,7 @@
     "ua-parser-js": "^0.7.24"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.10",
+    "@babel/core": "^7.29.6",
     "@babel/eslint-parser": "^7.12.10",
     "@babel/eslint-plugin": "^7.12.10",
     "@babel/plugin-proposal-class-properties": "^7.12.1",
